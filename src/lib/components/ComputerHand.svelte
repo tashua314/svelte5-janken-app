@@ -4,6 +4,7 @@
 
   export let computerHand = 'ぐー';
   const hands = ['ぐー', 'ちょき', 'ぱー'];
+  /** @type {ReturnType<typeof setInterval> | undefined} */
   let shuffleInterval;
 
   // シャッフル制御のリアクティブステートメント

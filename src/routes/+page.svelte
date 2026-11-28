@@ -5,13 +5,16 @@
   import AnimationArea from '$lib/components/AnimationArea.svelte';
   import WinStreak from '$lib/components/WinStreak.svelte';
 
+  /** @type {string | undefined} */
   let userHand;
   let computerHand = 'ぐー';
   let gameState = 'ready'; // 'ready', 'draw', 'playing'
+  /** @type {'draw' | 'win' | 'lose' | null | undefined} */
   let result;
   let isShuffling = true; // コンピュータの手のシャッフル制御
   let winStreak = 0; // 連勝数
 
+  /** @param {CustomEvent<string>} event */
   function handleUserSelect(event) {
     userHand = event.detail;
     gameState = 'playing';
