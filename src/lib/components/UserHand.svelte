@@ -1,8 +1,11 @@
 <script>
   import { createEventDispatcher } from 'svelte';
 
-  const dispatch = createEventDispatcher();
+  const dispatch = /** @type {import('svelte').EventDispatcher<{ select: string }>} */ (
+    createEventDispatcher()
+  );
 
+  /** @param {string} hand */
   function selectHand(hand) {
     dispatch('select', hand);
   }
